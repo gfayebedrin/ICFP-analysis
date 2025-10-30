@@ -1,0 +1,11 @@
+name: ICFP
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - numpy
+  - tifffile
+  - zarr
+  - dask
+  - napari
+  - cupy
